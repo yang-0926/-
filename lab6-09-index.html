@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D图书展示页面</title>
+    <!-- 引入Font Awesome图标库（用于开头图标） -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>数字图书展销平台 - Lab6</title>
+    <link type="text/css" rel="stylesheet" href="06.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <div class="container"> 
+            <!-- 开头添加图标（图书图标） -->
+            <a href="#" class="logo">
+                <i class="fas fa-book"></i>
+            </a>
+            <a href="#" class="logo">数字图书展销平台</a>
+            <div class="navigation">
+                <ul>
+                    <li><a href="#">首页</a></li>
+                    <li>
+                        <a href="#">图书分类</a>
+                        <div class="dropdown-menu">
+                            <a href="#">计算机科学</a>
+                            <a href="#">文学小说</a>
+                            <a href="#">历史传记</a>
+                            <a href="#">科普读物</a>
+                        </div>
+                    </li>
+                    <li><a href="#">新书上市</a></li>
+                    <li><a href="#">促销活动</a></li>
+                </ul>
+                <!-- 功能图标 -->
+                <div class="nav-icon">🔍</div>
+                <div class="nav-icon">🛒</div>
+            </div>
+            <div class="user-actions">
+                <button class="login-btn">登录</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <div class="main-content">
+            <!-- 左侧分类 -->
+            <aside class="sidebar">
+                <h3 class="category-title">图书分类</h3>
+                <ul class="category-list">
+                    <li><a href="#">计算机科学</a></li>
+                    <li><a href="#">文学小说</a></li>
+                    <li><a href="#">历史传记</a></li>
+                    <li><a href="#">科普读物</a></li>
+                    <li><a href="#">经济管理</a></li>
+                    <li><a href="#">艺术设计</a></li>
+                </ul>
+
+                <div class="filter-section">
+                    <h3 class="category-title">筛选条件</h3>
+                    <div class="filter-dropdown">
+                        <button class="filter-btn">
+                            价格区间
+                            <span>▼</span>
+                        </button>
+                        <div class="filter-options">
+                            <label><input type="checkbox"> 0-50元</label>
+                            <label><input type="checkbox"> 50-100元</label>
+                            <label><input type="checkbox"> 100-200元</label>
+                            <label><input type="checkbox"> 200元以上</label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- 中间内容 -->
+            <main class="content">
+                <!-- 轮播图 -->
+                <div class="carousel">
+                    <div class="carousel-slide">
+                        <div class="carousel-item"></div>
+                        <div class="carousel-item"></div>
+                        <div class="carousel-item"></div>
+                    </div>
+                </div>
+
+                <!-- 热门推荐 -->
+                <section>
+                    <h2 class="section-title">热门推荐</h2>
+                    <div class="book-grid">
+                        <div class="book-card">
+                            <div class="book-image" >
+                                <img src="../lab2/img/活着.jpg">
+                                <div class="book-overlay">
+                                    <button class="quick-view">快速查看</button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <h3>活着</h3>
+                                <p class="price">¥129.00</p>
+                            </div>
+                        </div>
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="../lab2/img/自卑与超越.jpg">
+                                <div class="book-overlay">
+                                    <button class="quick-view">快速查看</button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <h3>自卑与超越</h3>
+                                <p class="price">¥88.00</p>
+                            </div>
+                        </div>
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="../lab2/img/行为心理学.jpg">
+                                <div class="book-overlay">
+                                    <button class="quick-view">快速查看</button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <h3>行为心理学</h3>
+                                <p class="price">¥99.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 新书上市 -->
+                <section class="new-books">
+                    <h2 class="section-title">新书上市</h2>
+                    <table class="book-list">
+                        <tr>
+                            <td><img src="../lab2/img/不晚.jpg" alt="图书封面"></td>
+                            <td><a href="#">不晚</a></td>
+                            <td><span class="price">¥79.00</span></td>
+                        </tr>
+                        <tr>
+                            <td><img src="../lab2/img/人类简史.jpg" alt="图书封面"></td>
+                            <td><a href="#">人类简史</a></td>
+                            <td><span class="price">¥89.00</span></td>
+                        </tr>
+                        <tr>
+                            <td><img src="../lab2/img/当光有了形状.jpg" alt="图书封面"></td>
+                            <td><a href="#">当光有了形状</a></td>
+                            <td><span class="price">¥108.00</span></td>
+                        </tr>
+                    </table>
+                </section>
+            </main>
+
+            <!-- 右侧促销 -->
+            <aside class="promo-sidebar">
+                <div class="promo-item" >
+                  <img src="../lab2/img/精装三册.jpg" alt="精装三册促销">  
+                </div>
+                <div class="promo-item" ><img src="../lab2/img/第七天.jpg" alt="第七天促销"></div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- 登录弹窗 -->
+    <div class="login-modal">
+        <div class="login-form">
+            <div class="login-header">
+                <h3 class="login-title">用户登录</h3>
+                <button class="close-btn">&times;</button>
+            </div>
+            <form>
+                <div class="form-group">
+                    <label for="username">用户名</label>
+                    <input type="text" id="username" placeholder="请输入用户名">
+                </div>
+                <div class="form-group">
+                    <label for="password">密码</label>
+                    <input type="password" id="password" placeholder="请输入密码">
+                </div>
+                <button type="submit" class="login-submit">登录</button>
+                <div class="form-footer">
+                    <a href="#">忘记密码？</a> | <a href="#">注册账号</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // 下拉菜单切换
+        const dropdownItems = document.querySelectorAll('.navigation li');
+        dropdownItems.forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                const dropdown = item.querySelector('.dropdown-menu');
+                if (dropdown) dropdown.classList.add('show');
+            });
+            item.addEventListener('mouseleave', () => {
+                const dropdown = item.querySelector('.dropdown-menu');
+                if (dropdown) dropdown.classList.remove('show');
+            });
+        });
+
+        // 筛选器切换
+        const filterBtn = document.querySelector('.filter-btn');
+        const filterDropdown = document.querySelector('.filter-dropdown');
+        filterBtn.addEventListener('click', () => {
+            filterDropdown.classList.toggle('active');
+        });
+
+        // 登录弹窗切换
+        const loginBtn = document.querySelector('.login-btn');
+        const loginModal = document.querySelector('.login-modal');
+        const closeBtn = document.querySelector('.close-btn');
+
+        loginBtn.addEventListener('click', () => {
+            loginModal.classList.add('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            loginModal.classList.remove('active');
+        });
+
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
